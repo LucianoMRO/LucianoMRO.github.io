@@ -3,65 +3,130 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfólio de Luciano RO — desenvolvimento web, tecnologia e projetos.">
-<meta name="theme-color" content="#07030d">
-<title>Luciano RO | Portfólio</title>
+<meta name="description" content="Portfólio de Luciano MRO — Desenvolvedor Full Stack em formação. React, TypeScript, Node.js e interesse em IA aplicada.">
+<meta name="theme-color" content="#080808">
+<title>Luciano MRO &lt;/&gt; | Portfólio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23080808'/%3E%3Ctext x='50' y='66' font-size='42' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3E%3C/%3E%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./style.css">
 <script src="./script.js" defer></script>
 </head>
 <body>
-<div class="noise" aria-hidden="true"></div><div class="scanlines" aria-hidden="true"></div>
-<div class="lightning lightning-one" aria-hidden="true"></div><div class="lightning lightning-two" aria-hidden="true"></div>
-<main class="wrap">
+<header class="topbar">
+  <a class="brand" href="#inicio">Luciano MRO <span>&lt;/&gt;</span></a>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#tecnologias">Tecnologias</a>
+    <a class="nav-cta" href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
   <section class="hero" id="inicio">
-    <div class="hero-copy">
-      <p class="hello">Olá, eu sou</p>
-      <h1>LUCIANO <em>RO</em></h1>
+    <p class="eyebrow">Olá, eu sou</p>
+    <h1>Luciano MRO <span class="code">&lt;/&gt;</span></h1>
+    <p class="role">Desenvolvedor Full Stack em formação</p>
+    <p class="hero-text">Construo aplicações web com <strong>React, TypeScript e JavaScript</strong>, consumo de APIs REST e boas práticas de código. Estudo <strong>Node.js</strong> e <strong>IA aplicada</strong> ao desenvolvimento de produtos.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+      <a class="btn" href="https://github.com/LucianoMRO" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a class="btn" href="https://www.linkedin.com/in/lucianoro" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
     </div>
-    <div class="hero-art"><div class="avatar-frame"><img class="github-avatar" src="https://github.com/LucianoMRO.png" alt="Foto de perfil de Luciano no GitHub"></div><div class="hero-ring" aria-hidden="true"></div></div>
+    <p class="status"><span class="dot"></span> Aberto a oportunidades júnior e estágio em front-end/React ou IA · São Paulo, SP · Remoto</p>
   </section>
-  <section class="social-hub panel" aria-label="Minhas redes sociais">
-    <div class="social-heading"><span class="energy-dot"></span><h2>Conecte-se comigo</h2><small>REDES // ONLINE</small></div>
-    <div class="social-row social-featured">
-      <a href="https://github.com/LucianoMRO" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span><b>↗</b></a>
-      <a href="https://www.instagram.com/luciano.tech2026/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i><span>Instagram</span><b>↗</b></a>
-      <a href="https://www.linkedin.com/in/lucianomro" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span><b>↗</b></a>
+
+  <section class="section" id="sobre">
+    <h2><span class="marker"></span>Sobre mim</h2>
+    <p>Sou estudante de <strong>Desenvolvimento Full Stack na Avança Tech</strong>, com foco em front-end moderno. Nos meus projetos práticos trabalho com componentes React, tipagem com TypeScript, React Hooks, consumo de APIs REST e deploy de aplicações reais.</p>
+    <p>Meu próximo passo é aprofundar em <strong>Next.js, Tailwind CSS, testes automatizados</strong> e construir produtos com <strong>IA aplicada</strong> usando APIs de LLMs.</p>
+  </section>
+
+  <section class="section" id="projetos">
+    <h2><span class="marker"></span>Projetos em destaque</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>POKEDEX</h3>
+        <p>Aplicação interativa com busca, filtros por tipo, favoritos, evoluções e detalhes dos Pokémon. Serviços tipados, tratamento de erros e cache.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>PokéAPI</li></ul>
+        <div class="card-links">
+          <a href="https://pokedex-tawny-sigma.vercel.app/#inicio" target="_blank" rel="noopener noreferrer">Ver online ↗</a>
+          <a href="https://github.com/LucianoMRO/POKEDEX" target="_blank" rel="noopener noreferrer">Código ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Painel API</h3>
+        <p>Painel com requisições GET e POST e formulário de publicação, consumindo uma API REST com tipagem completa.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>API REST</li></ul>
+        <div class="card-links">
+          <a href="https://github.com/LucianoMRO/painel-api" target="_blank" rel="noopener noreferrer">Código ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>React Hooks na prática</h3>
+        <p>Estudos de useState e useEffect com contadores, lista de tarefas e cronômetro.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>Hooks</li></ul>
+        <div class="card-links">
+          <a href="https://github.com/LucianoMRO/Hooks" target="_blank" rel="noopener noreferrer">Código ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>CLIMATECH</h3>
+        <p>Site de clima com consulta de condições do tempo por cidade, publicado e no ar.</p>
+        <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+        <div class="card-links">
+          <a href="https://climatech-ruddy.vercel.app" target="_blank" rel="noopener noreferrer">Ver online ↗</a>
+          <a href="https://github.com/LucianoMRO/CLIMATECH" target="_blank" rel="noopener noreferrer">Código ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>TRAVELTECH</h3>
+        <p>Site de viagens com apresentação de destinos e layout responsivo, publicado e no ar.</p>
+        <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+        <div class="card-links">
+          <a href="https://traveltech-lu.vercel.app/" target="_blank" rel="noopener noreferrer">Ver online ↗</a>
+          <a href="https://github.com/LucianoMRO/TRAVELTECH" target="_blank" rel="noopener noreferrer">Código ↗</a>
+        </div>
+      </article>
+      <article class="card card-more">
+        <h3>Mais no GitHub</h3>
+        <p>Todos os meus códigos e projetos públicos, atualizados conforme estudo e evoluo.</p>
+        <div class="card-links">
+          <a href="https://github.com/LucianoMRO?tab=repositories" target="_blank" rel="noopener noreferrer">Ver repositórios ↗</a>
+        </div>
+      </article>
     </div>
   </section>
-  <section class="intro-grid" id="sobre">
-    <article class="panel about-panel">
-      <div class="panel-title"><i></i><h2>Sobre mim</h2><span class="slashes">////</span></div>
-      <p>Sou estudante de programação, com foco em desenvolvimento web. Atualmente, estou aprimorando meus conhecimentos em HTML, CSS e JavaScript, sempre buscando aprender e desenvolver novas habilidades.</p>
-      <div class="facts"><span>◆ &nbsp; Estudante</span><span>⌘ &nbsp; Dev em formação</span></div>
-    </article>
-    <article class="panel tech-panel">
-      <div class="panel-title"><i></i><h2>Tecnologias que estou estudando</h2><span class="slashes">////</span></div>
-      <div class="tech-list">
-        <div class="tech"><b><i class="devicon-html5-plain colored" aria-hidden="true"></i></b><span>HTML</span></div>
-        <div class="tech"><b><i class="devicon-css3-plain colored" aria-hidden="true"></i></b><span>CSS</span></div>
-        <div class="tech"><b><i class="devicon-javascript-plain colored" aria-hidden="true"></i></b><span>JavaScript</span></div>
-        <div class="tech"><b><i class="devicon-react-original colored" aria-hidden="true"></i></b><span>React</span></div>
-      </div>
-    </article>
+
+  <section class="section" id="tecnologias">
+    <h2><span class="marker"></span>Tecnologias</h2>
+    <ul class="skills">
+      <li>React.js</li><li>TypeScript</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li>
+      <li>Node.js</li><li>Git</li><li>GitHub</li><li>APIs REST</li><li>Vite</li><li>React Hooks</li>
+    </ul>
+    <p class="studying"><strong>Estudando atualmente:</strong> Next.js, Tailwind CSS, testes automatizados e IA aplicada com LLMs e APIs de IA.</p>
   </section>
-  <section class="panel projects-panel" id="projetos">
-    <div class="panel-title"><i></i><h2>Meus projetos</h2><a class="section-link" href="https://github.com/LucianoMRO?tab=repositories" target="_blank" rel="noopener noreferrer">Ver todos os projetos ↗</a></div>
-    <div class="projects-grid" id="projects-container"></div>
-    <p class="project-counter"><span id="project-count">0</span> projetos em destaque</p>
+
+  <section class="section" id="formacao">
+    <h2><span class="marker"></span>Formação</h2>
+    <p><strong>Avança Tech</strong> — Desenvolvimento Full Stack (em andamento)</p>
   </section>
-  <section class="bottom-grid">
-    <article class="panel repo-panel" id="repositorios">
-      <div class="repo-symbol">◉</div><div class="repo-copy"><div class="panel-title"><i></i><h2>Meus repositórios</h2></div><p>Confira meus códigos e projetos públicos no GitHub, atualizados automaticamente.</p><a class="btn btn-electric small" href="https://github.com/LucianoMRO?tab=repositories" target="_blank" rel="noopener noreferrer">Acessar GitHub ↗</a></div>
-    </article>
-    <article class="panel contact-panel" id="contato">
-      <div class="mail-symbol">✉</div><div class="contact-copy"><div class="panel-title"><i></i><h2>Entre em contato</h2></div><p>Vamos conversar! Estou aberto a novos desafios, conexões e oportunidades.</p><a class="btn btn-electric small" href="https://www.linkedin.com/in/lucianomro" target="_blank" rel="noopener noreferrer">Enviar mensagem ↗</a></div>
-    </article>
+
+  <section class="section contact" id="contato">
+    <h2><span class="marker"></span>Vamos conversar?</h2>
+    <p>Estou aberto a oportunidades júnior e de estágio em front-end/React ou IA, e a novas conexões na área.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/lucianoro" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/LucianoMRO" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a class="btn" href="https://www.instagram.com/luciano.tech2026/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    </div>
   </section>
-  <footer><span>Desenvolvido por <b>Luciano RO</b> © 2026</span></footer>
 </main>
-</body></html>
+
+<footer>
+  <p>Luciano MRO <span class="code">&lt;/&gt;</span> · São Paulo, SP, Brasil · <span id="year"></span></p>
+</footer>
+</body>
+</html>
